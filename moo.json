@@ -9,11 +9,11 @@
   "apps": {
     "fn-deepseek-harness": {
       "display_name": "DeepSeek Harness",
-      "version": "8.3.0",
-      "download_url": "https://github.com/FNOSP/fnos-dsh/releases/download/v8.3.0/fn-deepseek-harness-x86-v8.3.0-dsh-0.2.2-rc.5.fpk",
+      "version": "8.3.32",
+      "download_url": "https://github.com/FNOSP/fnos-dsh/releases/download/v8.3.32/fn-deepseek-harness-x86-v8.3.32-dsh-0.2.2-rc.5.fpk",
       "platform": "x86",
-      "sha256": "a80ed10cd53f97755fc1a800e550aeefa563075072750553c83e2c4b1fb90005",
-      "size_bytes": 338007,
+      "sha256": "bd5b48ed5596a35376533ffb1961c63e1af577c1cdc4db10c5e297748f51f058",
+      "size_bytes": 202361,
       "categories": [
         "AI"
       ],
@@ -22,8 +22,8 @@
       "bug_report_url": "https://github.com/FNOSP/fnos-dsh/issues",
       "maintainer": "tnnevol",
       "distributor": "FNOSP",
-      "updated_at": "2026-11-19",
-      "changelog": "### &nbsp;&nbsp;&nbsp;🚀 Features\n\n- **dsh**: 运行基线迁移到 DSH 0.2.2-rc.5（FNOS-057） &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(90c9e)</samp>](https://github.com/FNOSP/fnos-dsh/commit/90c9e202)\n- **tooling**: 加 pre-commit 守卫，拦截 pnpm install 写回的 catalog 污染 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(e2676)</samp>](https://github.com/FNOSP/fnos-dsh/commit/e2676ef5)\n\n### &nbsp;&nbsp;&nbsp;🐞 Bug Fixes\n\n- **plugins**:\n  - 清除 package.json 上被 pnpm install 写回的解析结果 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(38f03)</samp>](https://github.com/FNOSP/fnos-dsh/commit/38f035d0)\n  - 补齐 peerDependencies 上被 pnpm install 写回的解析结果 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(8e16e)</samp>](https://github.com/FNOSP/fnos-dsh/commit/8e16e378)\n- **tooling**:\n  - 索引重新生成到 8.3.0，version 用例补齐三处承载 fixture &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(0cf19)</samp>](https://github.com/FNOSP/fnos-dsh/commit/0cf19fd4)\n\n##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/FNOSP/fnos-dsh/compare/v8.2.7...v8.3.0)"
+      "updated_at": "2026-12-01",
+      "changelog": "### &nbsp;&nbsp;&nbsp;🚀 Features\n\n- **fnos**:\n  - 任务日志浮层与三条执行链日志汇入总日志（FNOS-059） &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(f54da)</samp>](https://github.com/FNOSP/fnos-dsh/commit/f54da203)\n  - 浮层层级改用 portal、nrm 可卸载、索引源可移除 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(8792c)</samp>](https://github.com/FNOSP/fnos-dsh/commit/8792ce07)\n  - 客户端统一日志入口，同时写入控制台与日志中心 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(3f62f)</samp>](https://github.com/FNOSP/fnos-dsh/commit/3f62f77b)\n  - 索引源每行按状态显示「添加」或「移除」 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(0385c)</samp>](https://github.com/FNOSP/fnos-dsh/commit/0385cac1)\n  - 已安装插件进入即自动查更新，查更新改流式分批推送 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(0b7de)</samp>](https://github.com/FNOSP/fnos-dsh/commit/0b7de432)\n  - 拿不到授权地址时触发官方登录兜底，轮询放慢到 3 秒 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(e52b0)</samp>](https://github.com/FNOSP/fnos-dsh/commit/e52b039b)\n  - 推荐插件名单加入 @fnnas-labs/fnos-cli &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(e32af)</samp>](https://github.com/FNOSP/fnos-dsh/commit/e32afe39)\n  - 工具箱可清理代装的 agent skill；安装流程不再内置 fnos-cli &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(4f607)</samp>](https://github.com/FNOSP/fnos-dsh/commit/4f60726c)\n  - 卸载确认改中性按钮、去掉警告图标、卸载过程进日志 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(665eb)</samp>](https://github.com/FNOSP/fnos-dsh/commit/665ebfbd)\n  - 日志时间显示完整年月日时分秒 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(04bd3)</samp>](https://github.com/FNOSP/fnos-dsh/commit/04bd359d)\n  - 工具箱可清理代装的 agent skill，确认框列出语义化路径 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(a1b9f)</samp>](https://github.com/FNOSP/fnos-dsh/commit/a1b9f5c2)\n  - 网关把插件请求写进运行日志中心 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(16269)</samp>](https://github.com/FNOSP/fnos-dsh/commit/16269e48)\n  - 运行日志落盘并按大小轮转，「查看日志」打开落盘目录 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(d37c8)</samp>](https://github.com/FNOSP/fnos-dsh/commit/d37c8a6f)\n  - 日志条数上限共用契约常量，列表改虚拟化滚动 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(c3d50)</samp>](https://github.com/FNOSP/fnos-dsh/commit/c3d5060c)\n  - 授权目录拆成「授权目录」与「应用共享目录」两个分组 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(3161e)</samp>](https://github.com/FNOSP/fnos-dsh/commit/3161e560)\n  - 日志页可配刷新间隔（不刷新 / 5 / 10 / 30 / 60 秒） &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(de982)</samp>](https://github.com/FNOSP/fnos-dsh/commit/de982607)\n  - 插件安装改走官方 pluginManager.updateBundle &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(e8a93)</samp>](https://github.com/FNOSP/fnos-dsh/commit/e8a93385)\n  - 已安装插件列表改用官方 listBundles 补状态，两数组合并 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(26d54)</samp>](https://github.com/FNOSP/fnos-dsh/commit/26d54cd1)\n  - 卸载与启用/禁用接入官方服务，自保护保留在本模块 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(1b150)</samp>](https://github.com/FNOSP/fnos-dsh/commit/1b1500ff)\n  - 飞牛设置与页面刷新改用 DSH 官方快捷键服务 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(96b96)</samp>](https://github.com/FNOSP/fnos-dsh/commit/96b96fb4)\n  - 插件版本清单改用官方 listVersions &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(aa880)</samp>](https://github.com/FNOSP/fnos-dsh/commit/aa88002e)\n  - 更新图标换 arrow-up，更新中锁按钮，安装条可取消 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(e2aba"
     }
   }
 }
