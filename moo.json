@@ -9,11 +9,11 @@
   "apps": {
     "fn-deepseek-harness": {
       "display_name": "DeepSeek Harness",
-      "version": "8.3.34",
-      "download_url": "https://github.com/FNOSP/fnos-dsh/releases/download/v8.3.34/fn-deepseek-harness-x86-v8.3.34-dsh-0.2.2-rc.5.fpk",
+      "version": "8.3.35",
+      "download_url": "https://github.com/FNOSP/fnos-dsh/releases/download/v8.3.35/fn-deepseek-harness-x86-v8.3.35-dsh-0.2.2-rc.5.fpk",
       "platform": "x86",
-      "sha256": "29894b4cebc24909665f4d04b90f482e5cec406a192a0595289bbe9c18de92dc",
-      "size_bytes": 211677,
+      "sha256": "e0de28c5f1aa9e03342a272498278f2f7504f6472cad52204e8d6fab78db50d5",
+      "size_bytes": 215182,
       "categories": [
         "AI"
       ],
@@ -22,8 +22,8 @@
       "bug_report_url": "https://github.com/FNOSP/fnos-dsh/issues",
       "maintainer": "tnnevol",
       "distributor": "FNOSP",
-      "updated_at": "2026-12-02",
-      "changelog": "### &nbsp;&nbsp;&nbsp;🚀 Features\n\n- **cli**:\n  - FPK 构建支持 --nosign 跳过 fnpack 签名 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(f03c9)</samp>](https://github.com/FNOSP/fnos-dsh/commit/f03c9ffd)\n- **fnos**:\n  - 非中文语言包统一用 Fygo 品牌 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(61a03)</samp>](https://github.com/FNOSP/fnos-dsh/commit/61a039ae)\n- **harness**:\n  - 安装与升级生命周期把不满足要求的 pnpm 升到 11.16.0 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(c1470)</samp>](https://github.com/FNOSP/fnos-dsh/commit/c147018c)\n  - 应用 i18n 的非中文语言包统一用 Fygo 品牌 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(8a17c)</samp>](https://github.com/FNOSP/fnos-dsh/commit/8a17cdfd)\n\n### &nbsp;&nbsp;&nbsp;🐞 Bug Fixes\n\n- **cli**:\n  - 构建期 pnpm 版本改从 packageManager 派生，不再另存一份 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(f9513)</samp>](https://github.com/FNOSP/fnos-dsh/commit/f951391c)\n  - 发布改用 pnpm publish，并把 registry 钉死官方源 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(a63b4)</samp>](https://github.com/FNOSP/fnos-dsh/commit/a63b44e4)\n- **gateway**:\n  - 合并 minimumReleaseAgeExclude 时给 scope 包加引号 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(63958)</samp>](https://github.com/FNOSP/fnos-dsh/commit/63958bf8)\n- **harness**:\n  - 安装失败的英文提示改用 Fygo 品牌 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(336ea)</samp>](https://github.com/FNOSP/fnos-dsh/commit/336ea454)\n\n##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/FNOSP/fnos-dsh/compare/v8.3.32...v8.3.34)"
+      "updated_at": "2026-12-03",
+      "changelog": "### &nbsp;&nbsp;&nbsp;🚀 Features\n\n- **cli**:\n  - FPK 构建支持 --nosign 跳过 fnpack 签名&quot; &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(23c4c)</samp>](https://github.com/FNOSP/fnos-dsh/commit/23c4c786)\n  - FPK 构建强制校验签名，缺签名即失败 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(8f088)</samp>](https://github.com/FNOSP/fnos-dsh/commit/8f088543)\n\n### &nbsp;&nbsp;&nbsp;🐞 Bug Fixes\n\n- **fnos**: 修复插件安装异常时先补齐 scope 条目的 YAML 引号 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(52e5e)</samp>](https://github.com/FNOSP/fnos-dsh/commit/52e5e120)\n\n##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/FNOSP/fnos-dsh/compare/v8.3.34...v8.3.35)"
     }
   }
 }
