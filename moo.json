@@ -9,11 +9,11 @@
   "apps": {
     "fn-deepseek-harness": {
       "display_name": "DeepSeek Harness",
-      "version": "8.3.35",
-      "download_url": "https://github.com/FNOSP/fnos-dsh/releases/download/v8.3.35/fn-deepseek-harness-x86-v8.3.35-dsh-0.2.2-rc.5.fpk",
+      "version": "10.0.1",
+      "download_url": "https://github.com/FNOSP/fnos-dsh/releases/download/v10.0.1/fn-deepseek-harness-x86-v10.0.1-dsh-0.3.0-rc.2.fpk",
       "platform": "x86",
-      "sha256": "e0de28c5f1aa9e03342a272498278f2f7504f6472cad52204e8d6fab78db50d5",
-      "size_bytes": 215182,
+      "sha256": "b9d7bee08dedf8512011c66c32001e3e0139fa4cdd44f273abacd1bf5c698ab4",
+      "size_bytes": 216049,
       "categories": [
         "AI"
       ],
@@ -22,8 +22,8 @@
       "bug_report_url": "https://github.com/FNOSP/fnos-dsh/issues",
       "maintainer": "tnnevol",
       "distributor": "FNOSP",
-      "updated_at": "2026-12-03",
-      "changelog": "### &nbsp;&nbsp;&nbsp;🚀 Features\n\n- **cli**:\n  - FPK 构建支持 --nosign 跳过 fnpack 签名&quot; &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(23c4c)</samp>](https://github.com/FNOSP/fnos-dsh/commit/23c4c786)\n  - FPK 构建强制校验签名，缺签名即失败 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(8f088)</samp>](https://github.com/FNOSP/fnos-dsh/commit/8f088543)\n\n### &nbsp;&nbsp;&nbsp;🐞 Bug Fixes\n\n- **fnos**: 修复插件安装异常时先补齐 scope 条目的 YAML 引号 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(52e5e)</samp>](https://github.com/FNOSP/fnos-dsh/commit/52e5e120)\n\n##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/FNOSP/fnos-dsh/compare/v8.3.34...v8.3.35)"
+      "updated_at": "2026-12-15",
+      "changelog": "### &nbsp;&nbsp;&nbsp;🚀 Features\n\n- **dsh**: 运行基线迁移到 DSH 0.3.0-rc.2 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(a68df)</samp>](https://github.com/FNOSP/fnos-dsh/commit/a68df56c)\n- **sponsors**: 头像按赞助金额连续缩放 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(f7efe)</samp>](https://github.com/FNOSP/fnos-dsh/commit/f7efe3e0)\n\n### &nbsp;&nbsp;&nbsp;🐞 Bug Fixes\n\n- **cli**:\n  - 插件发布改为 latest 与 next 同指最新版本并统一 pnpm CLI &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(e0802)</samp>](https://github.com/FNOSP/fnos-dsh/commit/e0802bfe)\n- **sponsors**:\n  - 保留历史支持者档位避免空名单 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(e7437)</samp>](https://github.com/FNOSP/fnos-dsh/commit/e74371a5)\n  - 以当前最高赞助金额作为头像缩放参考 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(b8c7a)</samp>](https://github.com/FNOSP/fnos-dsh/commit/b8c7abc5)\n  - 全零金额时回退最小头像 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(99a31)</samp>](https://github.com/FNOSP/fnos-dsh/commit/99a3116e)\n\n##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/FNOSP/fnos-dsh/compare/v9.0.7...v10.0.1)"
     }
   }
 }
