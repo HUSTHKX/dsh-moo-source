@@ -9,11 +9,11 @@
   "apps": {
     "fn-deepseek-harness": {
       "display_name": "DeepSeek Harness",
-      "version": "10.0.1",
-      "download_url": "https://github.com/FNOSP/fnos-dsh/releases/download/v10.0.1/fn-deepseek-harness-x86-v10.0.1-dsh-0.3.0-rc.2.fpk",
+      "version": "11.0.2",
+      "download_url": "https://github.com/FNOSP/fnos-dsh/releases/download/v11.0.2/fn-deepseek-harness-x86-v11.0.2-dsh-0.3.0-rc.5.fpk",
       "platform": "x86",
-      "sha256": "b9d7bee08dedf8512011c66c32001e3e0139fa4cdd44f273abacd1bf5c698ab4",
-      "size_bytes": 216049,
+      "sha256": "a1b01ad0f4f6a370765587e5958f89b000c16b9741d62b464b4743f820b5c758",
+      "size_bytes": 239099,
       "categories": [
         "AI"
       ],
@@ -22,8 +22,8 @@
       "bug_report_url": "https://github.com/FNOSP/fnos-dsh/issues",
       "maintainer": "tnnevol",
       "distributor": "FNOSP",
-      "updated_at": "2026-12-15",
-      "changelog": "### &nbsp;&nbsp;&nbsp;🚀 Features\n\n- **dsh**: 运行基线迁移到 DSH 0.3.0-rc.2 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(a68df)</samp>](https://github.com/FNOSP/fnos-dsh/commit/a68df56c)\n- **sponsors**: 头像按赞助金额连续缩放 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(f7efe)</samp>](https://github.com/FNOSP/fnos-dsh/commit/f7efe3e0)\n\n### &nbsp;&nbsp;&nbsp;🐞 Bug Fixes\n\n- **cli**:\n  - 插件发布改为 latest 与 next 同指最新版本并统一 pnpm CLI &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(e0802)</samp>](https://github.com/FNOSP/fnos-dsh/commit/e0802bfe)\n- **sponsors**:\n  - 保留历史支持者档位避免空名单 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(e7437)</samp>](https://github.com/FNOSP/fnos-dsh/commit/e74371a5)\n  - 以当前最高赞助金额作为头像缩放参考 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(b8c7a)</samp>](https://github.com/FNOSP/fnos-dsh/commit/b8c7abc5)\n  - 全零金额时回退最小头像 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(99a31)</samp>](https://github.com/FNOSP/fnos-dsh/commit/99a3116e)\n\n##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/FNOSP/fnos-dsh/compare/v9.0.7...v10.0.1)"
+      "updated_at": "2026-12-25",
+      "changelog": "### &nbsp;&nbsp;&nbsp;🚀 Features\n\n- **fnos**:\n  - 适配 DSH 0.3.0-rc.5 基线 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(61fde)</samp>](https://github.com/FNOSP/fnos-dsh/commit/61fdeca1)\n  - 目录选择器支持团队文件分组 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(a90d3)</samp>](https://github.com/FNOSP/fnos-dsh/commit/a90d3273)\n  - 全环境显示导出到 NAS 并解析网关前缀 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(86f83)</samp>](https://github.com/FNOSP/fnos-dsh/commit/86f83923)\n\n##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/FNOSP/fnos-dsh/compare/v10.2.1...v11.0.2)"
     }
   }
 }
