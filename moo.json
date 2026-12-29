@@ -9,11 +9,11 @@
   "apps": {
     "fn-deepseek-harness": {
       "display_name": "DeepSeek Harness",
-      "version": "11.0.2",
-      "download_url": "https://github.com/FNOSP/fnos-dsh/releases/download/v11.0.2/fn-deepseek-harness-x86-v11.0.2-dsh-0.3.0-rc.5.fpk",
+      "version": "11.1.2",
+      "download_url": "https://github.com/FNOSP/fnos-dsh/releases/download/v11.1.2/fn-deepseek-harness-x86-v11.1.2-dsh-0.4.0-rc.1.fpk",
       "platform": "x86",
-      "sha256": "a1b01ad0f4f6a370765587e5958f89b000c16b9741d62b464b4743f820b5c758",
-      "size_bytes": 239099,
+      "sha256": "15d3f6d28b4af9a0691c1e21d54a6faa37abf5dba36f40a69df67d16279e29b4",
+      "size_bytes": 241181,
       "categories": [
         "AI"
       ],
@@ -22,8 +22,8 @@
       "bug_report_url": "https://github.com/FNOSP/fnos-dsh/issues",
       "maintainer": "tnnevol",
       "distributor": "FNOSP",
-      "updated_at": "2026-12-25",
-      "changelog": "### &nbsp;&nbsp;&nbsp;🚀 Features\n\n- **fnos**:\n  - 适配 DSH 0.3.0-rc.5 基线 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(61fde)</samp>](https://github.com/FNOSP/fnos-dsh/commit/61fdeca1)\n  - 目录选择器支持团队文件分组 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(a90d3)</samp>](https://github.com/FNOSP/fnos-dsh/commit/a90d3273)\n  - 全环境显示导出到 NAS 并解析网关前缀 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(86f83)</samp>](https://github.com/FNOSP/fnos-dsh/commit/86f83923)\n\n##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/FNOSP/fnos-dsh/compare/v10.2.1...v11.0.2)"
+      "updated_at": "2026-12-29",
+      "changelog": "### &nbsp;&nbsp;&nbsp;🐞 Bug Fixes\n\n- **plugins**: 修复插件设置与概述页重复显示 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(a9125)</samp>](https://github.com/FNOSP/fnos-dsh/commit/a9125259)\n\n##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/FNOSP/fnos-dsh/compare/v11.1.1...v11.1.2)"
     }
   }
 }
