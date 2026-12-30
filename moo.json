@@ -9,11 +9,11 @@
   "apps": {
     "fn-deepseek-harness": {
       "display_name": "DeepSeek Harness",
-      "version": "11.1.2",
-      "download_url": "https://github.com/FNOSP/fnos-dsh/releases/download/v11.1.2/fn-deepseek-harness-x86-v11.1.2-dsh-0.4.0-rc.1.fpk",
+      "version": "11.2.5",
+      "download_url": "https://github.com/FNOSP/fnos-dsh/releases/download/v11.2.5/fn-deepseek-harness-x86-v11.2.5-dsh-0.4.0-rc.2.fpk",
       "platform": "x86",
-      "sha256": "15d3f6d28b4af9a0691c1e21d54a6faa37abf5dba36f40a69df67d16279e29b4",
-      "size_bytes": 241181,
+      "sha256": "aa01b9f778b279997c4041687c1de8a7023706f3e07e903f9ea0a0d14e3a7474",
+      "size_bytes": 244028,
       "categories": [
         "AI"
       ],
@@ -22,8 +22,8 @@
       "bug_report_url": "https://github.com/FNOSP/fnos-dsh/issues",
       "maintainer": "tnnevol",
       "distributor": "FNOSP",
-      "updated_at": "2026-12-29",
-      "changelog": "### &nbsp;&nbsp;&nbsp;🐞 Bug Fixes\n\n- **plugins**: 修复插件设置与概述页重复显示 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(a9125)</samp>](https://github.com/FNOSP/fnos-dsh/commit/a9125259)\n\n##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/FNOSP/fnos-dsh/compare/v11.1.1...v11.1.2)"
+      "updated_at": "2026-12-30",
+      "changelog": "### &nbsp;&nbsp;&nbsp;🚀 Features\n\n- **connector**:\n  - 从 feature 分支恢复 dsh-connector 插件目录 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(aa639)</samp>](https://github.com/FNOSP/fnos-dsh/commit/aa63901e)\n  - 适配 DSH 0.4.0-rc.1 并改用官方 MCP 管理 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(0df35)</samp>](https://github.com/FNOSP/fnos-dsh/commit/0df35134)\n  - 以独立 CLI 插件包与官方 cliAccounts 替换旧 CLI 桥 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(a8f94)</samp>](https://github.com/FNOSP/fnos-dsh/commit/a8f94ad2)\n  - 新增开源连接器商城内置目录、校验与镜像来源 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(8141a)</samp>](https://github.com/FNOSP/fnos-dsh/commit/8141a7fd)\n- **dsh**:\n  - 适配 DSH 0.4.0-rc.2 基线 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(4e9b9)</samp>](https://github.com/FNOSP/fnos-dsh/commit/4e9b9050)\n\n### &nbsp;&nbsp;&nbsp;🐞 Bug Fixes\n\n- **connector**:\n  - 修复 rc.1 工具目录与旧 CLI 记录恢复并透传商城镜像变量 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(14f14)</samp>](https://github.com/FNOSP/fnos-dsh/commit/14f14a1a)\n  - 修正 CLI 连接器示例的子命令与参数顺序 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(2bf2c)</samp>](https://github.com/FNOSP/fnos-dsh/commit/2bf2c339)\n- **fnos**:\n  - 修复非网关反向代理管理接口鉴权并统一同类接口边界 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(fac27)</samp>](https://github.com/FNOSP/fnos-dsh/commit/fac275f8)\n- **gateway**:\n  - 移除插件管理只读 POST 白名单 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(8012f)</samp>](https://github.com/FNOSP/fnos-dsh/commit/8012f84b)\n- **tooling**:\n  - 文档校验支持子计划编号 &nbsp;-&nbsp; by @dsh-agent-bot [<samp>(c2407)</samp>](https://github.com/FNOSP/fnos-dsh/commit/c2407d76)\n\n##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/FNOSP/fnos-dsh/compare/v11.1.3...v11.2.5)"
     }
   }
 }
